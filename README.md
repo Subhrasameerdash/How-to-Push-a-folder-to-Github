@@ -65,7 +65,7 @@ This is the recommended method if you have the [GitHub CLI](https://cli.github.c
 gh auth login
 
 # 2. Create the repository on GitHub and push your existing code
-gh repo create Subhrasameerdash/Path-finding-game-using-A-algo --public --source=. --remote=origin --push
+gh repo create Subhrasameerdash/<Your Repository Name> --public --source=. --remote=origin --push
 ```
 
 If you use this method, you are done! Your code is now on GitHub.
@@ -80,7 +80,7 @@ If you use this method, you are done! Your code is now on GitHub.
 6.  Copy the repository URL and link it to your local project:
 
 ```powershell
-git remote add origin https://github.com/Subhrasameerdash/Path-finding-game-using-A-algo.git
+git remote add origin https://github.com/Subhrasameerdash/<Your Repository Name>.git
 ```
 
 ### Step 5: Push Your Code
